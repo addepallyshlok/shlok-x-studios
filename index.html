@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shlok X Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<div id="particles-js"></div>
+<body>
+
+<!-- 🔥 INTRO SCREEN -->
+<div id="intro">
+  <h1><span>Shlok</span> X Studio</h1>
+</div>
+
+<!-- 🔥 NAVBAR -->
+<header>
+  <h2><span>Shlok</span> X Studio</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+
+<section class="hero">
+
+<video autoplay muted loop playsinline class="bg-video">
+  <source src="./videos/hero.mp4">
+</video>
+
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h1>
+      We Build <span id="typing"></span>
+    </h1>
+    <p>Editing • Web • Apps • AI</p>
+    <button onclick="scrollToSection('contact')">Hire Me</button>
+  </div>
+
+</section>
+
+<section class="about">
+  <div class="about-container">
+    
+    <div class="about-image">
+    <img src="images/shlok.jpg" alt="Shlok">
+    </div>
+
+    <div class="about-text">
+      
+    <h3 class="about-tagline">Developer • Leader • Future Agency Builder</h3>
+      <p>
+I’m Shlok, a passionate B.Tech student, developer, and aspiring entrepreneur focused on building high-impact digital experiences.
+
+Currently, I serve as a <strong>College Ambassador</strong> and the <strong>Vice Chair of CSI</strong>, where I actively contribute to tech communities, leadership, and innovation.
+
+I specialize in web development, UI/UX design, and branding, with a strong vision to build my own creative agency. I believe in consistency, discipline, and continuous growth — both in technology and in life.
+
+My goal is to create modern, impactful digital solutions that stand out and deliver real value.
+</p>
+    </div>
+
+  </div>
+</section>
+<!-- SERVICES -->
+<section id="services" class="services reveal">
+  <h2>Services</h2>
+  <div class="grid">
+    <div class="card">🎬 Editing</div>
+    <div class="card">🌐 Websites</div>
+    <div class="card">📱 App</div>
+    <div class="card">🤖 mini projects</div>
+    <div class="card">making posters</div>
+  <div class="card">promotions</div>
+  </div>
+</section>
+
+<section class="services">
+  <h2>What I Do</h2>
+  <div class="cards">
+    <div class="card">Web Development</div>
+    <div class="card">UI/UX Design</div>
+    <div class="card">promotions</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+
+  <div class="contact-box">
+
+    <h2>Let’s Work Together</h2>
+    <p>Have an idea or project? Let’s build something amazing.</p>
+
+    <form action="https://formspree.io/f/xrerplzo" method="POST">
+
+      <input type="text" name="name" placeholder="Your Name" required>
+
+      <input type="email" name="email" placeholder="Your Email" required>
+
+      <input type="text" name="phone" placeholder="WhatsApp Number">
+
+      <textarea name="message" placeholder="Tell me about your project..." required></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+
+  </div>
+
+</section>
+<a href="https://wa.me/917673983741" class="whatsapp" target="_blank">
+  💬
+  
+</a>
+<footer>
+  <p>© 2026 Shlok X Studio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
